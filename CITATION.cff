@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "RATAN Solar Data Tools"
+type: software
+authors:
+  - family-names: "Kaltman"
+    given-names: "Tatiana"
+  - family-names: "Stupishin"
+    given-names: "Alexey G."
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/Tatiana-Kaltman/ratan-solardata-tools"
+url: "https://github.com/Tatiana-Kaltman/ratan-solardata-tools"
+abstract: "IDL tools for processing RATAN-600 solar radio observations, including FITS reading, calibration, quiet-Sun subtraction, active-region spectra and spatial scans, and integrated fluxes."
+keywords:
+  - solar radio astronomy
+  - RATAN-600
+  - IDL
+  - spectropolarimetry
