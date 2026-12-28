@@ -1,0 +1,6 @@
+C:\temp\ratan-solardata-tools\quiet_sun_template\example_20111010\input_fits_az\20111001_130326_sun0_out.fits
+C:\temp\ratan-solardata-tools\quiet_sun_template\example_20111010\input_fits_az\20111010_130044_sun0_out.fits
+C:\temp\ratan-solardata-tools\quiet_sun_template\example_20111010\input_fits_az\20111021_125819_sun0_out.fits
+C:\temp\ratan-solardata-tools\quiet_sun_template\example_20111010\input_fits_az\20111022_125809_sun0_out.fits
+smoothing 
+asu_dyn_smooth_RATAN_combined: method=1, slit_vert=0.40000000, slit_horz=900.00000, lim_top=0.80000000, lim_edge=0.90000000, down=1, symm=0
