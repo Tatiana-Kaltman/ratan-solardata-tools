@@ -273,7 +273,7 @@ for ipage = 0L, n_pages-1L do begin
     last_panel = (first_panel + 8L) < (n_plot-1L)
 
     !p.multi = [0,1,1]
-    window, 1, xs=scr[0]*0.95, ys=scr[1]*0.95
+    window, 1, xs=1800, ys=1000
     erase
     !p.multi = [0,3,3]
 
@@ -311,7 +311,7 @@ for ipage = 0L, n_pages-1L do begin
 
             plot, xint, reform(rat_all[first_scan,*,ifr]), color=black, $
                   title=title, xtitle='Scan coordinate, arcsec', $
-                  ytitle='Flux density, Jy/arcsec', charsize=2.25, $
+                  ytitle='Flux density, Jy/arcsec', charsize=3.0, $
                   xrange=[min(xint), max(xint)], xstyle=1, $
                   yrange=panel_yrange, ystyle=1, $
                   xmargin=[8,2], ymargin=[5,3]
@@ -326,10 +326,11 @@ for ipage = 0L, n_pages-1L do begin
             oplot, xint, reform(smoo[*,0,ifr]), color=red, thick=2
 
             if ip eq first_panel then $
-                spu_legend, item_dat, box=0, number=2, $
-                            linestyle=[0,0,0], thick=1.5, charsize=2.1, $
-                            colors=color_dat, /right
-        endif
+                 spu_legend, item_dat, box=0, number=2, $
+                            linestyle=[0,0,0], thick=1.5, $
+                            charsize=1.3, spacing=1.3, pspacing=1, $
+                            colors=color_dat, /right            
+            endif
     endfor
 
     if n_pages eq 1 then begin
