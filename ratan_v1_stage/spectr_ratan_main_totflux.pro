@@ -90,7 +90,7 @@ pro spectr_ratan_main_totflux, pathfname, fitstille, qs_template_name, ar, shift
     ; Diagnostic: calibrated data, quiet Sun, and residual active-region signal.
     if keyword_set(trace) then $ 
         spectr_ratan_plot_get_all_scans, prefix, xr, rat, ost, quiet_sun, $ 
-            work_freqs, plot_freqs, xra, gra1, gra2, wincnt
+            work_freqs, plot_freqs, xra, gra1, gra2, wincnt, postfix=postfix
 
     ; Select positions for output spectra.
     all_positions = 0B

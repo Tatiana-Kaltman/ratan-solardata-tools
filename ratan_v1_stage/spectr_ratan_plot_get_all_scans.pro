@@ -1,5 +1,8 @@
 pro spectr_ratan_plot_get_all_scans, prefix, xr, rat, ost, quiet_sun, $ 
-    freq_arr, plot_freqs, xra, gra1, gra2, wincnt
+    freq_arr, plot_freqs, xra, gra1, gra2, wincnt, postfix=postfix
+
+    ; Include the subtraction method in the filename to avoid overwriting.
+    if n_elements(postfix) eq 0 then postfix = ''
 
     black=0 & red=200 & blue=100 & green=40
     loadct, 12
@@ -53,10 +56,10 @@ pro spectr_ratan_plot_get_all_scans, prefix, xr, rat, ost, quiet_sun, $
             endfor
 
             if n_pages eq 1 then begin
-                png_name = 'AR_'+prefix+'_all_'+smode+'.png'
+                png_name = 'AR_'+prefix+'_all_'+smode+postfix+'.png'
             endif else begin
                 page_tag = strtrim(string(ipage+1L, format='(I2.2)'),2)
-                png_name = 'AR_'+prefix+'_all_'+smode+'_'+page_tag+'.png'
+                png_name = 'AR_'+prefix+'_all_'+smode+postfix+'_'+page_tag+'.png'
             endelse
             write_png, png_name, tvrd(/true)
             print, 'Saved scan plot: '+png_name
