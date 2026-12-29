@@ -237,23 +237,18 @@ diagnostic PNGs.
 
 ## Using the template in the main package
 
-After checking the template, copy the SAV file to
-`examples/20111010/input/qs_shablon/` and name it
-`AR_11312_20111010_template_qs_sun.sav`. Preserve the previous template if
-you want to compare results.
+The quiet-Sun template `20111001_template_qs_sun.sav`
+is already included in `examples/20111010/input/qs_shablon/`.
+No additional preparation is required to run the example.
 
-In `examples/20111010/config_example20111010.pro`, specify the template
-path and include `shablon` in the list of methods. To run this method alone:
+When constructing a new template for another observation,
+place the resulting SAV file in the corresponding
+`input/qs_shablon/` directory, specify its filename
+in `qs_template_name`, and include `shablon` in `use_methods`
+in the configuration file.
 
-```idl
-cfg['qs_template_name'] = input_dir + sep + 'qs_shablon' + sep + $
-    'AR_11312_20111010_template_qs_sun.sav'
-
-cfg['use_methods'] = ['shablon']
-```
-
-See the [main package documentation](../README.md) for running the
-processing pipeline.
+See the [main package documentation](../README.md) for running
+the processing pipeline.
 
 ## Authorship
 
