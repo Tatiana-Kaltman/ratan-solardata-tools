@@ -1,5 +1,7 @@
 # RATAN Solar Data Tools
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25743199.svg)](https://doi.org/10.5281/zenodo.25743199)
+
 IDL tools for the analysis of solar active regions using multi-frequency radio scans from RATAN-600.
 
 The package reads RATAN-600 FITS scans, selects working frequency channels,
